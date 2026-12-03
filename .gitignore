@@ -1,0 +1,6 @@
+# Keep design references and local build output out of the GitHub repo.
+design-spec.md
+design-concepts-reply.md
+design-spec-reply.md
+prompt-*.txt
+out/
